@@ -1,0 +1,19 @@
+{
+	"args": {
+		"mode": "id",
+		"template": "safebooru",
+		"start": 1,
+		"end": -1,
+		"tags": "-ai_generated+AUTHOR_PLACEHOLDER",
+		"path": "PATH_PLACEHOLDER/cron_uploader/anon/queue/AUTHOR_PLACEHOLDER",
+		"proxy": "http://localhost:7890",
+		"thread": 3,
+		"retry_max": "3",
+		"log_level": "Info",
+		"deduplication": "strict",
+		"chksums": false,
+		"with_metadata": true,
+		"make_config": false,
+		"no_print_log": false
+	}
+}
